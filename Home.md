@@ -1,5 +1,6 @@
 Welcome to the UnremovableEffects wiki!
 
+For build.gradle file:
 ```groovy
 repositories {
     [...]
@@ -11,3 +12,5 @@ dependencies {
     modImplementation "com.github.Xires87:UnremovableEffects:1.0.0"
 }
 ```
+
+[Usage in Haemorrhage mod](https://github.com/Xires87/Haemorrhage/blob/master/src/main/java/net/fryc/imbleeding/ImBleeding.java)
