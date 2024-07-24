@@ -1,3 +1,5 @@
+# In 1.1.0 it is done with datapacks. See readme file
+
 After registering your status effect, cast it to "[Unremovable](https://github.com/Xires87/UnremovableEffects/blob/master/src/main/java/net/fryc/unremovableeffects/interfaces/Unremovable.java)" and call "setUnremovable" method:
 ```java
 @Override
