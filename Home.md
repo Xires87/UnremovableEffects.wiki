@@ -9,7 +9,7 @@ repositories {
 
 dependencies {
     [...]
-    modImplementation "com.github.Xires87:UnremovableEffects:1.0.0"
+    modImplementation "com.github.Xires87:UnremovableEffects:1.1.0"
 }
 ```
 
