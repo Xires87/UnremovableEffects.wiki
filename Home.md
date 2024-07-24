@@ -13,4 +13,4 @@ dependencies {
 }
 ```
 
-[Usage in Haemorrhage mod](https://github.com/Xires87/Haemorrhage/blob/master/src/main/java/net/fryc/imbleeding/ImBleeding.java)
+[Usage in Haemorrhage mod](https://github.com/Xires87/Haemorrhage/blob/master/src/main/resources/data/unremovableeffects/unremovable_status_effects/imbleeding_unremovable_effects.json)
